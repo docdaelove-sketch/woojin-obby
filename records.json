@@ -1,5 +1,12 @@
 [
   {
+    "name": "김우진",
+    "timeSec": 36,
+    "baseTime": 36,
+    "missedStars": 0,
+    "date": "2026. 11. 30."
+  },
+  {
     "name": "뚱돼지혜승",
     "timeSec": 38,
     "baseTime": 38,
@@ -201,12 +208,5 @@
     "baseTime": 54,
     "missedStars": 1,
     "date": "2026. 10. 18."
-  },
-  {
-    "name": "10살 우진",
-    "timeSec": 165,
-    "baseTime": 165,
-    "missedStars": 0,
-    "date": "챔피언"
   }
 ]
